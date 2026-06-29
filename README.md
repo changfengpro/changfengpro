@@ -1,1 +1,1 @@
-[![GitHub Roast 评分徽章](https://githubroast.dev/api/badge/changfengpro)](https://githubroast.dev/u/changfengpro)
+[![GitHub Roast](https://githubroast.dev/api/card/changfengpro?theme=dark)](https://githubroast.dev/u/changfengpro)

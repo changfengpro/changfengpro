@@ -1,8 +1,6 @@
-<p align="center">
-  <img src="https://ask.qcloudimg.com/http-save/yehe-8932508/31bfc8469a4705e675f22d782fad754e.gif" alt="profile animation" width="100%" />
-</p>
+<h1 align="center">Hi, I'm changfengpro</h1>
 
-<h2 align="center">Reach me on&nbsp; ฅ^•ﻌ•^ฅ</h2>
+<h3 align="center">Embedded Linux · Robotics · Developer Tools</h3>
 
 <p align="center">
   <a href="mailto:2728019272@qq.com">
@@ -16,7 +14,7 @@
 
 ---
 
-<h2 align="center">Technology Stack&nbsp; 🐈‍⬛</h2>
+<h2 align="center">Technology Stack</h2>
 
 <p align="center">
   <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
@@ -30,30 +28,40 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Embedded-00c2ff?style=flat-square&labelColor=0d1117" alt="Embedded" />
+  <img src="https://img.shields.io/badge/Embedded-00d7c3?style=flat-square&labelColor=0d1117" alt="Embedded" />
   <img src="https://img.shields.io/badge/RoboMaster-ff4b8b?style=flat-square&labelColor=0d1117" alt="RoboMaster" />
   <img src="https://img.shields.io/badge/RK%20Linux-7b61ff?style=flat-square&labelColor=0d1117" alt="RK Linux" />
-  <img src="https://img.shields.io/badge/DDS-00d7c3?style=flat-square&labelColor=0d1117" alt="DDS" />
+  <img src="https://img.shields.io/badge/DDS-58a6ff?style=flat-square&labelColor=0d1117" alt="DDS" />
 </p>
 
 ---
 
-<table align="center">
-  <tr>
-    <td>
-      <img
-        src="https://github-readme-stats.vercel.app/api?username=changfengpro&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=00d7c3&icon_color=ff4b8b"
-        alt="GitHub stats"
-      />
-    </td>
-    <td>
-      <img
-        src="https://github-readme-stats.vercel.app/api/top-langs/?username=changfengpro&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff4b8b&text_color=ffffff"
-        alt="Most used languages"
-      />
-    </td>
-  </tr>
-</table>
+<h2 align="center">GitHub Stats</h2>
+
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=changfengpro&theme=github_dark"
+    alt="Profile details"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=changfengpro&theme=github_dark"
+    alt="GitHub stats"
+  />
+  <img
+    src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=changfengpro&theme=github_dark"
+    alt="Most used languages"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://github-readme-streak-stats.herokuapp.com/?user=changfengpro&theme=github-dark-blue&hide_border=true"
+    alt="GitHub streak"
+  />
+</p>
 
 <p align="center">
   <img
@@ -64,7 +72,7 @@
 
 ---
 
-<h2 align="center">About Me&nbsp; 🦇</h2>
+<h2 align="center">About Me</h2>
 
 <p align="center">
   I build things close to hardware, Linux, networks, and automation.<br />
@@ -81,6 +89,12 @@
   <code>networking</code>
   ·
   <code>developer tools</code>
+</p>
+
+<p align="center">
+  <a href="https://githubroast.dev/u/changfengpro">
+    <img src="https://githubroast.dev/api/card/changfengpro?theme=dark" alt="GitHub Roast" />
+  </a>
 </p>
 
 [![GitHub Roast](https://githubroast.dev/api/card/changfengpro?theme=dark)](https://githubroast.dev/u/changfengpro)

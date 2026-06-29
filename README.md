@@ -1,30 +1,86 @@
-<h1 align="center">Hi 👋, I'm changfengpro</h1>
-<h3 align="center">A RMer who wants to participate in the Super Tournament</h3>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=changfengpro&label=Profile%20views&color=0e75b6&style=flat" alt="changfengpro" /> </p>
-
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=changfengpro" alt="changfengpro" /></a> </p>
-
-<p align="left"> <a href="https://twitter.com/" target="blank"><img src="https://img.shields.io/twitter/follow/?logo=twitter&style=for-the-badge" alt="" /></a> </p>
-
-- 🔭 I’m currently working on **LanNuo**
-
-- 🌱 I’m currently learning **Linux kernel development**
-
-- 👯 I’m looking to collaborate on **embedded system**
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
+<p align="center">
+  <img src="https://ask.qcloudimg.com/http-save/yehe-8932508/31bfc8469a4705e675f22d782fad754e.gif" alt="profile animation" width="100%" />
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="hexo.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/hexoio/hexoio-icon.svg" alt="hexo" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mathworks.com/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Matlab_Logo.png" alt="matlab" width="40" height="40"/> </a> <a href="https://opencv.org/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/opencv/opencv-icon.svg" alt="opencv" width="40" height="40"/> </a> <a href="https://www.photoshop.com/en" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/photoshop/photoshop-line.svg" alt="photoshop" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://www.qt.io/" target="_blank" rel="noreferrer"> <img src="https://upload.wikimedia.org/wikipedia/commons/0/0b/Qt_logo_2016.svg" alt="qt" width="40" height="40"/> </a> </p>
+<h2 align="center">Reach me on&nbsp; ฅ^•ﻌ•^ฅ</h2>
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=changfengpro&show_icons=true&locale=en&layout=compact" alt="changfengpro" /></p>
+<p align="center">
+  <a href="mailto:2728019272@qq.com">
+    <img src="https://img.shields.io/badge/Email-2728019272%40qq.com-181717?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117&color=ff4b8b" alt="Email" />
+  </a>
+  <a href="https://github.com/changfengpro">
+    <img src="https://img.shields.io/badge/GitHub-changfengpro-181717?style=flat-square&logo=github&logoColor=white&labelColor=0d1117" alt="GitHub" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=changfengpro&style=flat-square&color=ff4b8b&label=Profile+Views" alt="Profile views" />
+</p>
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=changfengpro&show_icons=true&locale=en" alt="changfengpro" /></p>
+---
 
-<p><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=changfengpro&" alt="changfengpro" /></p>
+<h2 align="center">Technology Stack&nbsp; 🐈‍⬛</h2>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/Shell-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Shell" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=111111" alt="Linux" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Embedded-00c2ff?style=flat-square&labelColor=0d1117" alt="Embedded" />
+  <img src="https://img.shields.io/badge/RoboMaster-ff4b8b?style=flat-square&labelColor=0d1117" alt="RoboMaster" />
+  <img src="https://img.shields.io/badge/RK%20Linux-7b61ff?style=flat-square&labelColor=0d1117" alt="RK Linux" />
+  <img src="https://img.shields.io/badge/DDS-00d7c3?style=flat-square&labelColor=0d1117" alt="DDS" />
+</p>
+
+---
+
+<table align="center">
+  <tr>
+    <td>
+      <img
+        src="https://github-readme-stats.vercel.app/api?username=changfengpro&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=00d7c3&icon_color=ff4b8b"
+        alt="GitHub stats"
+      />
+    </td>
+    <td>
+      <img
+        src="https://github-readme-stats.vercel.app/api/top-langs/?username=changfengpro&layout=compact&hide_border=true&bg_color=0d1117&title_color=ff4b8b&text_color=ffffff"
+        alt="Most used languages"
+      />
+    </td>
+  </tr>
+</table>
+
+<p align="center">
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=changfengpro&bg_color=0d1117&color=00d7c3&line=ff4b8b&point=f9d65c&area=true&hide_border=true"
+    alt="Contribution graph"
+  />
+</p>
+
+---
+
+<h2 align="center">About Me&nbsp; 🦇</h2>
+
+<p align="center">
+  I build things close to hardware, Linux, networks, and automation.<br />
+  I like small tools, reliable systems, and code that can survive real devices.
+</p>
+
+<p align="center">
+  <code>embedded</code>
+  ·
+  <code>linux</code>
+  ·
+  <code>robotics</code>
+  ·
+  <code>networking</code>
+  ·
+  <code>developer tools</code>
+</p>
 
 [![GitHub Roast](https://githubroast.dev/api/card/changfengpro?theme=dark)](https://githubroast.dev/u/changfengpro)

@@ -3,7 +3,7 @@
 <h3 align="center">Embedded Linux · Robotics · Developer Tools</h3>
 
 <p align="center">
-  <a href="mailto:2728019272@qq.com">
+  <a href="mailto:info@rmer-hy.ip-ddns.com">
     <img src="https://img.shields.io/badge/Email-2728019272%40qq.com-181717?style=flat-square&logo=gmail&logoColor=white&labelColor=0d1117&color=ff4b8b" alt="Email" />
   </a>
   <a href="https://github.com/changfengpro">

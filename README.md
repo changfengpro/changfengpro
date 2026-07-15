@@ -90,10 +90,6 @@
   ·
   <code>developer tools</code>
 </p>
-
-<p align="center">
-  <a href="https://githubroast.dev/u/changfengpro">
-    <img src="https://githubroast.dev/api/card/changfengpro?theme=dark" alt="GitHub Roast" />
-  </a>
+<a href="https://ghfind.com/u/changfengpro?ref=badge"><img src="https://ghfind.com/api/card/changfengpro?theme=light" alt="GitHub Roast" width="600" /></a>
 </p>
 

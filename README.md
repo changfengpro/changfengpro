@@ -91,7 +91,7 @@
   <code>developer tools</code>
 </p>
 <a href="https://ghfind.com/u/changfengpro?ref=badge">
-  <img src="https://ghfind.com/api/card/changfengpro?theme=light" alt="GitHub Roast" width="600" />
+    <img src="https://ghfind.com/api/card/changfengpro?theme=dark" alt="GitHub Roast" width="600" />
 </a>
 </p>
 
